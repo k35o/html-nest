@@ -1,3 +1,5 @@
+import { describe, expect, it } from 'vite-plus/test';
+
 import {
   CONTENT_CATEGORY_METAS,
   HTML_ELEMENT_DESCRIPTIONS,
@@ -6,8 +8,8 @@ import {
   HTML_ELEMENTS,
   HTML_ELEMENT_TAGS,
   applyElementDescriptions,
-  type HtmlElementInfo,
 } from '../src/index.ts';
+import type { HtmlElementInfo } from '../src/index.ts';
 
 // Keep element lookup out of the test bodies so they stay branch-free.
 const el = (tag: string): HtmlElementInfo => {
