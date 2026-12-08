@@ -1,3 +1,5 @@
+import { describe, expect, it } from 'vite-plus/test';
+
 import plugin from '../src/oxlint.ts';
 
 // The rule is exercised directly through its ESLint-compatible surface

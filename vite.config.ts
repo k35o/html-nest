@@ -30,7 +30,6 @@ export default defineConfig({
     unbundle: true,
   },
   test: {
-    globals: true,
     include: ['tests/**/*.test.ts'],
   },
   staged: {

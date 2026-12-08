@@ -1,3 +1,5 @@
+import { describe, expect, it } from 'vite-plus/test';
+
 import { HTML_ELEMENT_DESCRIPTIONS } from '../src/descriptions.ts';
 import {
   CONTENT_CATEGORY_LABEL,
@@ -11,9 +13,8 @@ import {
   getElement,
   getParents,
   relationOf,
-  type ContentCategory,
-  type HtmlElementInfo,
 } from '../src/index.ts';
+import type { ContentCategory, HtmlElementInfo } from '../src/index.ts';
 
 const TAG_SET = new Set(HTML_ELEMENT_TAGS);
 const CATEGORY_SET = new Set<string>(Object.keys(CONTENT_CATEGORY_LABEL));
