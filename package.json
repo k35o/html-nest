@@ -62,6 +62,7 @@
     "fmt": "vp fmt",
     "check": "vp check",
     "check:write": "vp check --fix",
+    "check:fast": "pnpm check && pnpm typecheck && pnpm test",
     "typecheck": "tsc --noEmit",
     "prepublishOnly": "pnpm build",
     "prepare": "vp config"
